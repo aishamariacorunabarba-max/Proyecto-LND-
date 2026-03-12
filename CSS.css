@@ -1,0 +1,78 @@
+header{
+background:#2c3e50;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+/* móvil */
+
+@media (max-width:600px){
+header{
+font-size:18px;
+}
+}
+
+/* tablet */
+
+@media (min-width:601px) and (max-width:900px){
+header{
+font-size:22px;
+}
+}
+
+/* ordenador */
+
+@media (min-width:901px){
+header{
+font-size:28px;
+}
+}
+footer{
+background:#222;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+@media (max-width:600px){
+footer{
+font-size:12px;
+}
+}
+
+@media (min-width:601px){
+footer{
+font-size:16px;
+}
+<section class="galeria">
+
+<img src="img/perro1.jpg" alt= "Labrador">
+<img src="img/perro2.jpg">
+<img src="img/perro3.jpg">
+<img src="img/perro4.jpg">
+<img src="img/perro5.jpg">
+<img src="img/perro6.jpg">
+<img src="img/perro7.jpg">
+<img src="img/perro8.jpg">
+<img src="img/perro9.jpg">
+<img src="img/perro10.jpg">
+
+</section>
+}
+.galeria{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+}
+
+.galeria img{
+width:300px;
+border-radius:10px;
+transition:transform 0.3s;
+}
+
+.galeria img:hover{
+transform:scale(1.1);
+}
